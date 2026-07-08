@@ -1,0 +1,14 @@
+{
+  "name": "zalo-music-bot",
+  "version": "1.0.0",
+  "description": "Bot tu dong gui 1-2 bai nhac (file local) vao group Zalo moi ngay",
+  "type": "module",
+  "scripts": {
+    "login": "node login.js",
+    "groups": "node getGroupId.js",
+    "send": "node sendMusic.js"
+  },
+  "dependencies": {
+    "zca-js": "^2.1.2"
+  }
+}
